@@ -198,18 +198,10 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%">
-<img width="100%" src="https://ghstats.dev/api/card?username=SANS002&theme=radical" />
-</td>
-<td width="50%">
-<img width="100%" src="https://ghstats.dev/api/langs?username=SANS002&theme=radical&layout=bar" />
-</td>
-</tr>
-</table>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=SANS002&bg_color=0d1117&color=39FF14&line=F72585&point=FFD700&area=true&hide_border=true" />
+![Followers](https://img.shields.io/github/followers/SANS002?style=for-the-badge&logo=github&color=F72585&labelColor=0D1117)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSANS002&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&logo=github&color=0A66C2&labelColor=0D1117)
+![BurnerPass Last Commit](https://img.shields.io/github/last-commit/SANS002/BurnerPass?style=for-the-badge&logo=git&color=39FF14&labelColor=0D1117)
+![BurnerPass Top Language](https://img.shields.io/github/languages/top/SANS002/BurnerPass?style=for-the-badge&logo=python&color=FFD700&labelColor=0D1117)
 
 </div>
 

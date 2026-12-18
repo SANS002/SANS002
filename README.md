@@ -3,28 +3,28 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F72585,100:39FF14&height=180&section=header&text=SANTHOSH%20K&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Python%20Developer&descAlignY=60&descSize=20">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=800&color=F72585&center=true&vCenter=true&width=650&lines=%3E+SANTHOSH+K_;%3E+PYTHON+DEV_;%3E+LOADING+SKILLS...+100%25_;%3E+PRESS+START+TO+HIRE_" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=F72585&center=true&vCenter=true&width=700&lines=%3E+Santhosh+K_;%3E+Python+Developer_;%3E+Flask+%7C+FastAPI+%7C+PostgreSQL_;%3E+Open+to+new+opportunities_" alt="Typing SVG" />
 </a>
 
 ![Visitors](https://komarev.com/ghpvc/?username=SANS002&style=for-the-badge&color=blueviolet&label=VISITORS)
-![Level](https://img.shields.io/badge/LEVEL-ENTRY--DEV-39FF14?style=for-the-badge&logo=leveluppro&logoColor=white)
-![Status](https://img.shields.io/badge/STATUS-READY%20PLAYER%20ONE-FF2079?style=for-the-badge&logo=gamejolt&logoColor=white)
+![Role](https://img.shields.io/badge/ROLE-PYTHON%20DEVELOPER-39FF14?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-FF2079?style=for-the-badge)
 
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=500&height=45&lines=%F0%9F%95%B9%EF%B8%8F+PLAYER+PROFILE" alt="Player Profile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=500&height=45&lines=%F0%9F%91%A4+ABOUT+ME" alt="About Me" />
 </div>
 
 ```
 ┌──────────────────────────────────────────────────────────┐
-│  NAME    : Santhosh K                                     │
-│  CLASS   : Python Developer                               │
-│  BASE    : Dindigul, Tamil Nadu, IN                        │
-│  QUEST   : B.E Computer Science & Engineering (2021-2025)  │
-│  MAIL    : santhoshkanagaraj66@gmail.com                  │
+│  NAME      : Santhosh K                                   │
+│  ROLE      : Python Developer                             │
+│  LOCATION  : Dindigul, Tamil Nadu, IN                     │
+│  EDUCATION : B.E Computer Science & Engineering (2021-2025)│
+│  EMAIL     : santhoshkanagaraj66@gmail.com                │
 └──────────────────────────────────────────────────────────┘
 ```
 
@@ -32,6 +32,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhosh-k-10477a255/)
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SANS002)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-SANS002-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sans002/)
 [![HackerRank](https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/santhoshkanagar1)
 
 </div>
@@ -39,7 +40,7 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%93%9C+QUEST+LOG" alt="Quest Log" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%93%9D+PROFESSIONAL+SUMMARY" alt="Professional Summary" />
 </div>
 
 ```
@@ -55,15 +56,15 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=100000&repeat=false&color=FFD700&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%8E%AE+INVENTORY" alt="Inventory" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=1&pause=100000&repeat=false&color=FFD700&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%9B%A0%EF%B8%8F+TECHNICAL+SKILLS" alt="Technical Skills" />
 </div>
 
 ```
 ┌──────────────────┬──────────────────────────────────────────────┐
-│ CATEGORY          │ ITEMS EQUIPPED                                │
+│ CATEGORY          │ TECHNOLOGIES                                  │
 ├──────────────────┼──────────────────────────────────────────────┤
 │ Programming        │ Python                                        │
-│ Frameworks         │ FastAPI, Flask                                │
+│ Frameworks         │ FastAPI, Flask, Django REST Framework         │
 │ API Development    │ REST APIs, JSON, HTTP Methods, Status Codes   │
 │ Python Concepts    │ OOP, Data Structures, Exception Handling,     │
 │                     │ List Comprehensions, Async, Threading,       │
@@ -77,13 +78,13 @@
 ```
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=500&height=30&lines=POWER-UPS" alt="Power-Ups" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=500&height=30&lines=LANGUAGES+%26+TECHNOLOGIES" alt="Languages and Technologies" />
 <br>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,html,css,mysql,postgres,flask,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,django,flask,postgres,mysql,docker,flutter,dart,c,cpp,cs,html,css&theme=dark" />
 </div>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=500&height=30&lines=UTILITY+BELT" alt="Utility Belt" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=500&height=30&lines=DEVELOPMENT+TOOLS" alt="Development Tools" />
 <br>
 <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,figma,git,github,postman&theme=dark" />
 </div>
@@ -91,41 +92,43 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=700&height=45&lines=%F0%9F%8F%86+BOSS+BATTLES+CLEARED" alt="Boss Battles Cleared" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=700&height=45&lines=%F0%9F%9A%80+FEATURED+PROJECT" alt="Featured Project" />
 </div>
 
 ```
-> Stock Price Prediction Web Application
-  [ Python | Flask | SQLAlchemy ]
+> BurnerPass - Self-Destructing Secret Sharing App
+  [ Python | Django REST Framework | PostgreSQL | Flutter ]
 
-  - Developed a Python and Flask web application for stock
-    price analysis and forecasting
-  - Built REST API functionality for handling requests and
-    application data flow
-  - Integrated external financial data using yfinance
-  - Used SQLAlchemy ORM for database interaction and data
-    management
-  - Implemented input validation and exception handling for
-    reliable request processing
-  - Structured backend functionality using maintainable
-    Python code and reusable components
-  - Tested and debugged application functionality during
-    development
-  - Implemented data processing and visualization for
-    presenting stock information
-  - Used Git and GitHub for source code management
+  - Built a REST API that shares sensitive data (API keys,
+    temporary passwords, tokens) through single-use links
+  - Encrypted every secret with Fernet (AES-128 + HMAC)
+    before saving it to the database
+  - Made secrets readable only once: after the first read,
+    the secret is marked as burned and the stored
+    ciphertext is cleared
+  - Added expiry time (TTL) from 1 to 168 hours, and a
+    status endpoint that checks a secret without opening it
+  - Used database transactions and row locking so two
+    requests cannot read the same secret at the same time
+  - Wrote a Django management command to remove expired
+    and burned records
+  - Kept the encryption key in an environment variable,
+    and used UUIDv4 for secret IDs
+  - Built the Flutter client (Dart, Provider) with deep
+    links; backend on Vercel, frontend on Firebase
 ```
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-Stock--Price--Prediction-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/SANS002/Stock-price-prediction)
+[![Live App](https://img.shields.io/badge/LIVE_APP-burnerpass.web.app-39FF14?style=for-the-badge&logo=firebase&logoColor=black)](https://burnerpass.web.app/)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-BurnerPass-FFD700?style=for-the-badge&logo=github&logoColor=black)](https://github.com/SANS002/BurnerPass)
 
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%8F%B0+GUILD+HISTORY" alt="Guild History" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%92%BC+EXPERIENCE" alt="Experience" />
 </div>
 
 ```
@@ -140,7 +143,7 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=1&pause=100000&repeat=false&color=FFD700&center=true&vCenter=true&width=700&height=45&lines=%F0%9F%8E%93+CHARACTER+BACKSTORY" alt="Character Backstory" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1&pause=100000&repeat=false&color=FFD700&center=true&vCenter=true&width=700&height=45&lines=%F0%9F%8E%93+EDUCATION" alt="Education" />
 </div>
 
 ```
@@ -148,7 +151,7 @@
   SSM Institute of Engineering and Technology, Dindigul
   74% | 2021-2025
 
-  SKILL TREE UNLOCKED:
+  RELEVANT COURSEWORK:
   Data Structures & Algorithms | OOP | DBMS |
   Operating Systems | Computer Networks |
   Software Engineering
@@ -157,7 +160,27 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%8C%90+LANGUAGES+SPOKEN" alt="Languages Spoken" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1&pause=100000&repeat=false&color=F72585&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%A7%A9+PROBLEM+SOLVING" alt="Problem Solving" />
+</div>
+
+```
+> Practicing data structures and algorithms in Python
+  on LeetCode and HackerRank.
+
+  LeetCode   : leetcode.com/u/sans002
+  HackerRank : hackerrank.com/profile/santhoshkanagar1
+```
+
+<div align="center">
+
+[![LeetCode Profile](https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sans002/)
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%8C%90+LANGUAGES" alt="Languages" />
 </div>
 
 <div align="center">
@@ -170,7 +193,7 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%93%8A+STATS+SCREEN" alt="Stats Screen" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=1&pause=100000&repeat=false&color=39FF14&center=true&vCenter=true&width=650&height=45&lines=%F0%9F%93%8A+GITHUB+STATS" alt="GitHub Stats" />
 </div>
 
 <div align="center">
@@ -194,9 +217,9 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1&pause=100000&repeat=false&color=FFD700&center=true&vCenter=true&width=650&height=35&lines=%F0%9F%95%B9%EF%B8%8F+INSERT+COIN+TO+COLLABORATE" alt="Insert Coin" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1&pause=100000&repeat=false&color=FFD700&center=true&vCenter=true&width=650&height=35&lines=%F0%9F%A4%9D+LET'S+WORK+TOGETHER" alt="Let's Work Together" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=1000&color=FFD700&center=true&vCenter=true&width=500&lines=THANKS+FOR+VISITING!;GAME+OVER...+CONTINUE%3F+Y%2FN" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=1000&color=FFD700&center=true&vCenter=true&width=500&lines=THANKS+FOR+VISITING!;FEEL+FREE+TO+REACH+OUT+ON+LINKEDIN" alt="Typing SVG" />
 
 </div>
 
